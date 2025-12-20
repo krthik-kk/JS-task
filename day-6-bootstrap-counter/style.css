@@ -1,0 +1,11 @@
+body {
+    font-family: sans-serif;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+button {
+    min-width: 100px;
+}
